@@ -1,3 +1,5 @@
+#  https://github.com/maimbillyl/OranGeo/tree/main
+
 # Privacy Policy for OranGeo
 
 **Effective Date:** August 15, 2026
@@ -9,9 +11,23 @@
 * **No Remote Data Collection:** OranGeo does not collect, store, transmit, or share any personal or non-personal user data.
 * **100% Offline Operation:** All app operations, photo processing, and image metadata editing occur entirely on your device. Your photos and personal files are never uploaded to external servers or third-party services.
 
+* CameraX live preview, and Location logging only require core permissions (CAMERA and LOCATION).  If a user denies Call Log, Contacts permissions, the app remains 100% functional.
+
 ## Location Permissions
-* **In-App Functionality Only:** OranGeo requests access to your device's location, contact list, Alarm, Calender, etc..  solely to power essential local features (such as applying geotags to photos or calculating local spatial metrics directly inside the app).
+* **In-App Functionality Only:** OranGeo requests access to your device's location, contct list, ..  solely to power essential local features (such as applying geotags to photos or calculating local spatial metrics directly inside the app).
 * **Zero Location Tracking or Sharing:** Location information is accessed strictly in real time for immediate feature functionality. It is never transmitted, recorded remotely, tracked, or shared with external entities.
+
+## Camera Permissions
+* **In-App Functionality Only:** OranGeo requests access to your device's Camera, contct list, Alarm, Calander, etc..  solely to power essential local features (such as applying geotags to photos or calculating local spatial metrics directly inside the app).
+* **Zero Location Tracking or Sharing:** Location information is accessed strictly in real time for immediate feature functionality. It is never transmitted, recorded remotely, tracked, or shared with external entities.
+
+## READ_CONTACTS Permissions
+* **In-App Functionality Only:** OranGeo requests access to your device's Contct list.  solely to power essential local features populate contact details while updating planner data.  If denied also the app will work.  only thing the fetching details from contact list will not happen.  
+* **Zero Contact list Tracking or Sharing:** Contact list read will  never transmitted, recorded remotely, tracked, or shared with external entities.
+
+## READ_CALL_LOG Permissions
+* **In-App Functionality Only:** OranGeo requests access to your device's Call Log  solely to power essential local features populate last dialled number  while using the Scan and Call option. Fetching last dialled number and allow Call / WhatsApp.  
+* **Zero CALL_LOG Tracking or Sharing:**  Call Log Data fetched will  never transmitted, recorded remotely, tracked, or shared with external entities.
 
 ## Third-Party Access
 Because OranGeo runs locally without network data collection, no user information is shared with third-party service providers, advertisers, or analytics networks.
